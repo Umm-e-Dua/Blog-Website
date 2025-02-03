@@ -1,7 +1,7 @@
 "use client";
 import * as React from 'react';
 import Link from 'next/link';
-import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa';
+import {  FaLinkedinIn, } from 'react-icons/fa';
 
 const Footer: React.FC = () => {
   const menuItems = {
@@ -11,11 +11,10 @@ const Footer: React.FC = () => {
   };
 
   const socialIcons = [
-    { icon: <FaFacebookF />, href: 'https://facebook.com', alt: 'Facebook' },
-    { icon: <FaTwitter />, href: 'https://twitter.com', alt: 'Twitter' },
-    { icon: <FaInstagram />, href: 'https://instagram.com', alt: 'Instagram' },
-    { icon: <FaLinkedinIn />, href: 'https://linkedin.com', alt: 'LinkedIn' },
-    { icon: <FaYoutube />, href: 'https://youtube.com', alt: 'YouTube' },
+    
+    { icon: <FaLinkedinIn />, href: 'https://www.linkedin.com'
+    // ', alt: 'LinkedIn' },
+    } 
   ];
 
   return (
@@ -57,7 +56,7 @@ const Footer: React.FC = () => {
         <div>Copyright 2022 Avion LTD</div>
         <div className="flex gap-6">
           {socialIcons.map((icon, index) => (
-            <Link key={index} href={icon.href} aria-label={icon.alt}>
+            <Link key={index} href={icon.href} aria-label={icon.href} >
               <span className="text-lg">{icon.icon}</span>
             </Link>
           ))}
